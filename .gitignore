@@ -36,6 +36,15 @@ yarn-error.log*
 # vercel
 .vercel
 
+# database
+*.db
+*.sqlite
+
+# ai-server cache
+ai-server/__pycache__/
+ai-server/.venv/
+ai-server/models/
+
 # typescript
 *.tsbuildinfo
 next-env.d.ts
