@@ -197,6 +197,19 @@
   text-decoration: line-through;
 }
 
+.error-detail-item {
+  border-left-width: 3px;
+}
+.error-detail-wrong {
+  border-left-color: oklch(0.577 0.245 27.325);
+}
+.error-detail-missing {
+  border-left-color: oklch(0.75 0.15 85);
+}
+.error-detail-extra {
+  border-left-color: oklch(0.65 0.15 340);
+}
+
 @keyframes pulse-recording {
   0%, 100% { opacity: 1; }
   50% { opacity: 0.5; }

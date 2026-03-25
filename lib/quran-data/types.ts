@@ -28,6 +28,7 @@ export interface WordEvaluation {
   expected: string;
   got: string | null;
   status: "correct" | "wrong" | "missing" | "extra";
+  similarity?: number;
 }
 
 export interface EvaluationResult {

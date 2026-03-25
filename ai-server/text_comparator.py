@@ -123,6 +123,7 @@ def align_words(expected: list[str], got: list[str]) -> list[dict]:
                 "expected": expected[i - 1],
                 "got": got[j - 1],
                 "status": status,
+                "similarity": round(sim, 3),
             })
             i -= 1
             j -= 1

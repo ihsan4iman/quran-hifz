@@ -68,7 +68,15 @@
     "trySelfCheck": "To'g'ri matnni ko'rish uchun o'z-o'zini tekshirishdan foydalaning yoki Sozlamalarda OpenAI API kalitini qo'shing.",
     "viaLocal": "Mahalliy server orqali baholandi",
     "viaCloud": "OpenAI bulut orqali baholandi",
-    "usedCloud": "Mahalliy server mavjud emas — bulut baholash ishlatildi"
+    "usedCloud": "Mahalliy server mavjud emas — bulut baholash ishlatildi",
+    "errorDetails": "Xatolar tafsiloti",
+    "wrongExplanation": "\"{expected}\" o'rniga \"{got}\" o'qildi",
+    "wrongClose": "Yaqin, lekin talaffuzni tekshiring",
+    "wrongFar": "Butunlay boshqa so'z",
+    "missingExplanation": "\"{expected}\" so'zi tushirib qoldirildi",
+    "extraExplanation": "\"{got}\" so'zi qo'shilgan, lekin matnda yo'q",
+    "noErrors": "Xatolar topilmadi",
+    "wordNumber": "So'z #{number}"
   },
   "progress": {
     "title": "Natijalaringiz",

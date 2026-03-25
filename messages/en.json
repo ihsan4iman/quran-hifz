@@ -68,7 +68,15 @@
     "trySelfCheck": "Use Self-Check to see the correct text, or set an OpenAI API key in Settings for cloud evaluation.",
     "viaLocal": "Evaluated via local server",
     "viaCloud": "Evaluated via OpenAI cloud",
-    "usedCloud": "Local server unavailable — used cloud evaluation"
+    "usedCloud": "Local server unavailable — used cloud evaluation",
+    "errorDetails": "Error Details",
+    "wrongExplanation": "Read \"{got}\" instead of \"{expected}\"",
+    "wrongClose": "Close, but check the pronunciation",
+    "wrongFar": "Completely different word",
+    "missingExplanation": "The word \"{expected}\" was skipped",
+    "extraExplanation": "The word \"{got}\" was added, but is not in the text",
+    "noErrors": "No errors found",
+    "wordNumber": "Word #{number}"
   },
   "progress": {
     "title": "Your Progress",

@@ -381,7 +381,7 @@ export function HifzMode({ meta, ayahs, surahNumber }: HifzModeProps) {
             </div>
           )}
 
-          {evaluation && <AiFeedback result={evaluation} />}
+          {evaluation && <AiFeedback result={evaluation} ayahs={rangeAyahs} />}
 
           {showSelfCheck && !evaluation && (
             <Card className="border-dashed">

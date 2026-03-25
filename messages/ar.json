@@ -68,7 +68,15 @@
     "trySelfCheck": "استخدم الفحص الذاتي لرؤية النص الصحيح، أو أضف مفتاح OpenAI API في الإعدادات للتقييم السحابي.",
     "viaLocal": "تم التقييم عبر الخادم المحلي",
     "viaCloud": "تم التقييم عبر سحابة OpenAI",
-    "usedCloud": "الخادم المحلي غير متاح — تم استخدام التقييم السحابي"
+    "usedCloud": "الخادم المحلي غير متاح — تم استخدام التقييم السحابي",
+    "errorDetails": "تفاصيل الأخطاء",
+    "wrongExplanation": "قُرئت \"{got}\" بدلاً من \"{expected}\"",
+    "wrongClose": "قريبة، لكن تحقق من النطق",
+    "wrongFar": "كلمة مختلفة تماماً",
+    "missingExplanation": "تم تخطي كلمة \"{expected}\"",
+    "extraExplanation": "تمت إضافة كلمة \"{got}\" وهي ليست في النص",
+    "noErrors": "لم يتم العثور على أخطاء",
+    "wordNumber": "الكلمة #{number}"
   },
   "progress": {
     "title": "تقدمك",

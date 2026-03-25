@@ -43,6 +43,7 @@ interface WordResult {
   expected: string | null;
   got: string | null;
   status: "correct" | "wrong" | "missing" | "extra";
+  similarity?: number;
 }
 
 function alignWords(expected: string[], got: string[]): WordResult[] {
@@ -76,6 +77,7 @@ function alignWords(expected: string[], got: string[]): WordResult[] {
         expected: expected[i - 1],
         got: got[j - 1],
         status: sim >= 0.8 ? "correct" : "wrong",
+        similarity: Math.round(sim * 1000) / 1000,
       });
       i--; j--;
     } else if (i > 0 && (j === 0 || trace[i][j] === 1)) {
